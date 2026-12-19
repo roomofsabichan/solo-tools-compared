@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://roomofsabichan.github.io/solo-tools-compared/sitemap.xml
